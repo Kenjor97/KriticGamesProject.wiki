@@ -1,4 +1,4 @@
-<strong>Kritic Games Project Wiki 
+# <strong>Kritic Games Project Wiki 
 ___
 
 INTRODUCTION  
