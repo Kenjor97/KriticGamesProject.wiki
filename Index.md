@@ -2,7 +2,7 @@
 
 * [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction)
 
-* Mechanics
+* [Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)
   * Cameras
   * Controls
 
