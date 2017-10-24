@@ -34,7 +34,25 @@
 
 ## <strong>Overview
 
-**Type**
+**Type**:
+
+Plataformer, Metroidvania
+
+**View**:
+
+2D
+
+**Aesthetic**:
+
+Cartoon 3D
+
+**Adjectives**:
+
+Medieval Fantasy, Dungeons, Metroidvania.
+
+**Target**:
+
+International, + 16 [PEGI](http://www.pegi.info/en/index)
  
 
 
