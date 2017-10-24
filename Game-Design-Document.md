@@ -52,7 +52,7 @@ Medieval Fantasy, Dungeons, Metroidvania.
 
 **Target**:
 
-International, +16 [(PEGI)](http://www.pegi.info/en/index)
+International, +7 [(PEGI)](http://www.pegi.info/en/index)
 
 **Plataforms**:
 
