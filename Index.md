@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction)
 
 * [Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)
-  * Cameras
+  * [Cameras](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics/_edit#cameras)
   * Controls
 
 * Menus/Flow
