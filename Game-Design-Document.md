@@ -1,6 +1,6 @@
 # <strong>Index
 
-* Introduction
+* [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Design-Document#introduction)
 
 * Mechanics
   * Cameras
