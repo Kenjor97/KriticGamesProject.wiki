@@ -35,7 +35,7 @@ Low
  * Keyboard
  * Xbox 360
 
-## <strong>Gameplay
+                                               ## <strong>Gameplay
 
 
 ## <strong>Sinopsis
