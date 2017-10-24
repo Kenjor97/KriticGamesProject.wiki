@@ -1,0 +1,1 @@
+https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics#controls
