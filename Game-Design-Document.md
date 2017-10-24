@@ -1,12 +1,37 @@
 # <strong>Index
 
-·Introduction
-·Mechanics
-   
-   ·Cameras
-   ·Controls
+* Introduction
 
-·Menus/Flow
+* Mechanics
+  * Cameras
+  * Controls
+
+* Menus/Flow
+
+* Game Elements
+  * User Interface
+  * Enemies 
+  * Items
+
+* Level Mechanics
+  * Platforms
+
+* Levels
+
+* Common Objectives
+
+* Level 1
+
+* Level 2
+
+* Level 3
+
+* Lore and History
+
+* World Description
+
+ 
+
 
 
 
