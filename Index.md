@@ -6,7 +6,7 @@
   * [Cameras](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics#cameras)
   * [Controls](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics#controls)
 
-* Menus/Flow
+* [Menus/Flow](https://github.com/Kenjor97/KriticGamesProject/wiki/Menus-and-Flow)
 
 * Game Elements
   * User Interface
