@@ -15,3 +15,5 @@
    * w/A/S/D and ARROWS to select option/button.
    * MOUSE to move and select option/button.
 
+[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
+
