@@ -17,11 +17,11 @@
   * [Platforms](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Mechanics#platforms)
 
 * [Levels](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#levels)
-  * [Level 1]()
+  * [Level 1](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-1)
 
-  * [Level 2]()
+  * [Level 2](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-2)
 
-  * [Level 3]()
+  * [Level 3](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-3)
 
 * [Common Objectives](https://github.com/Kenjor97/KriticGamesProject/wiki/Common-Objectives#common-objectives)
 
