@@ -13,18 +13,17 @@
   * [Enemies](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#enemies) 
   * [Items](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#items)
 
-* Level Mechanics
-  * Platforms
+* [Level Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Mechanics#level-mechanics)
+  * [Platforms](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Mechanics#platforms)
 
-* Levels
+* [Levels](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#levels)
+  * [Level 1]()
 
-* Common Objectives
+  * [Level 2]()
 
-* Level 1
+  * [Level 3]()
 
-* Level 2
-
-* Level 3
+* [Common Objectives](https://github.com/Kenjor97/KriticGamesProject/wiki/Common-Objectives#common-objectives)
 
 * Lore and History
 
