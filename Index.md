@@ -9,9 +9,9 @@
 * [Menus/Flow](https://github.com/Kenjor97/KriticGamesProject/wiki/Menus-and-Flow)
 
 * [Game Elements](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements)
-  * User Interface
-  * Enemies 
-  * Items
+  * [User Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#user-interface)
+  * [Enemies](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#enemies) 
+  * [Items](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#items)
 
 * Level Mechanics
   * Platforms
