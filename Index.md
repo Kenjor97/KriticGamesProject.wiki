@@ -10,7 +10,7 @@
    * Platforms
    * Computer Graphics Requirements
    * Controllers
-   * Software  
+   * Used Software  
 * [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
    * Mechanics and Dynamics
    * Game Flow  
