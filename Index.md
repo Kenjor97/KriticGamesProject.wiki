@@ -9,7 +9,6 @@
    * Visual Style
    * Target
    * Software  
-   * Lore(?)
 * [Game Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
    * Mechanics and Dynamics
    * Game Flow  
