@@ -11,7 +11,7 @@
    * [Computer Graphics Requirements](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#computer-graphic-requirements)
    * [Controllers](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#controllers)
    * [Used Software](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#used-software)  
-* [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
+* [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay)  
    * Mechanics and Dynamics
    * Game Flow  
       * Microflow  
