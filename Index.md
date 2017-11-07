@@ -8,6 +8,8 @@
    * Aesthetic
    * Target
    * Platforms
+   * Computer Graphics Requirements
+   * Controllers
    * Software  
 * [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
    * Mechanics and Dynamics
