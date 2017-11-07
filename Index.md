@@ -6,7 +6,7 @@
    * Genre  
    * Synopsis  
    * Gameplay  
-   * Visual Style
+   * Aesthetic
    * Target
    * Software  
 * [Game Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
