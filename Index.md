@@ -5,12 +5,11 @@
    * Game Features
    * Genre  
    * Synopsis  
-   * Gameplay  
    * Aesthetic
    * Target
    * Platforms
    * Software  
-* [Game Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
+* [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
    * Mechanics and Dynamics
    * Game Flow  
       * Microflow  
