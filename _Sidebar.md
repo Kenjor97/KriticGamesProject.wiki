@@ -1,4 +1,4 @@
 <strong>[Home](https://github.com/Kenjor97/KriticGamesProject/wiki)  
-<strong>[Game Design Document]  
+<strong>[Game Design Document](https://github.com/Kenjor97/KriticGamesProject/wiki/GDD)  
 <strong>[Level Design Document]  
 <strong>[Contact Information]
