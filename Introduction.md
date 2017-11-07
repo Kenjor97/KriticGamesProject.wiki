@@ -1,33 +1,36 @@
 # <strong>Introduction
-**Game Concept**:   _Blacksmith Fury_ is a videogame in which we controll Gallus, a blacksmith whose worst enemy is The Puppeteer, who created evil puppets in order to rule the Kingdom. Gallus, using awesome weapons and items that he created, pretends to defeat the Puppeteer and save all the people from the evil creatures.  
+### Game Concept  
+_Blacksmith Fury_ is a videogame in which we controll Gallus, a blacksmith whose worst enemy is The Puppeteer, who created evil puppets in order to rule the Kingdom. Gallus, using awesome weapons and items that he created, pretends to defeat the Puppeteer and save all the people from the evil creatures.  
   
-**Game Features**:  
+### Game Features  
  * _Simple but fun_: Our point is to make a simple game, not a rule-breaker, but it **must** to be fun to play. We decided to concentrate our effort in that.
  * _Fancy_: We want to keep it elegant, with no bugs, with no problems, and very well thought, that every enemy, every element, every prop, everything, is in the right place. 
  * Dynamism: We designed the game thinking in made it quick, but challenging. The levels are dynamic, all of them are related and you can explore all the levels, or not.  
   
-**Genre**:  2.5D Platform-Adventure, Metroidvania
+### Genre  
+2.5D Platform-Adventure, Metroidvania
 
-**Synopsis**: There was a puppeteer who sold wood-maded puppets to the children of a kingdom. One day, a blacksmith came to the kingdom and asked the puppeteer to work together in iron-maded puppets, but the puppeteer rejected his offer. Then, the blacksmith decided to make the iron-maded puppets by himself. The children were pleased with the new toys, and they forgot of the wood-maded puppets. The puppeteer was so angry, and decided to get revenge. He created thousands of evil puppets with dark powers who could rust the iron. The puppeteer proclaimed himself the king of the Kingdom of the Puppets. Now, you're the blacksmith, and you have to defend the kingdom from the Puppeteer and his evil puppets.  
+### Synopsis  
+There was a puppeteer who sold wood-maded puppets to the children of a kingdom. One day, a blacksmith came to the kingdom and asked the puppeteer to work together in iron-maded puppets, but the puppeteer rejected his offer. Then, the blacksmith decided to make the iron-maded puppets by himself. The children were pleased with the new toys, and they forgot of the wood-maded puppets. The puppeteer was so angry, and decided to get revenge. He created thousands of evil puppets with dark powers who could rust the iron. The puppeteer proclaimed himself the king of the Kingdom of the Puppets. Now, you're the blacksmith, and you have to defend the kingdom from the Puppeteer and his evil puppets.  
 
-**Aesthetic**:
+### Aesthetic
 Cartoon, 3D levels and 2D Characters  
 
-**Target**:
+### Target
 International, +7 [(PEGI)](http://www.pegi.info/en/index)
 
-**Platforms**:
+### Platforms
 PC
 
-**Computer Graphic Requirements**:
+### Computer Graphic Requirements
 Low
 
-**Controllers**:
+### Controllers
 
  * Keyboard
  * Xbox 360
 
-**Used Software**:  
+### Used Software  
 
  * Maya
  * 3DMax
