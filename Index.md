@@ -1,43 +1,39 @@
 # <strong>Index
 
-* [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction)
+* [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction)  
+   * Game Concept
+   * Game Features
+   * Genre  
+   * Synopsis  
+   * Gameplay  
+   * Visual Style
+   * Target
+   * Software  
+* [Game Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)  
+   * Mechanics and Dynamics
+   * Game Flow  
+      * Microflow  
+   * Characters
+      * The Blacksmith (Gallus, provisional)
+      * First Enemy
+      * Second Enemy
+      * Third Enemy
+      * Fourth Enemy
+      * Boss  
+   * Items and Skills 
+   * Weapons
+   * Movement and Physics  
+      * Controls  
+      * Interaction between elements
+* Interface  
 
-* [Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics)
-  * [Cameras](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics#cameras)
-  * [Controls](https://github.com/Kenjor97/KriticGamesProject/wiki/Mechanics#controls)
-
-* [Menus/Flow](https://github.com/Kenjor97/KriticGamesProject/wiki/Menus-and-Flow)
-
-* [Game Elements](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements)
-  * [User Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#user-interface)
-  * [Enemies](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#enemies) 
-  * [Items](https://github.com/Kenjor97/KriticGamesProject/wiki/Game-Elements#items)
-
-* [Level Mechanics](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Mechanics#level-mechanics)
-  * [Platforms](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Mechanics#platforms)
-
-* [Levels](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#levels)
-  * [Level 1](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-1)
-
-  * [Level 2](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-2)
-
-  * [Level 3](https://github.com/Kenjor97/KriticGamesProject/wiki/Levels#level-3)
-
-* [Common Objectives](https://github.com/Kenjor97/KriticGamesProject/wiki/Common-Objectives#common-objectives)
-
-* Lore and History
-
-* World Description
-
-
-
-
-
-
- 
-
-
-
-
-
-
+   * Flowchart
+   * Title Screen
+   * Menu
+   * Game
+   * Pause
+   * Settings
+   * Extras
+* Art
+   * 2D Art  
+   * 3D Art
