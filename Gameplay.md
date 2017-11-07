@@ -1,15 +1,19 @@
-# <strong>Mechanics
+# <strong>Mechanics and Dynamics
 
 **List of mechanics and dynamics in the game**
 
- * Basic Mechanics
+ * Mechanics
+    * Run:
+    * Jump:
+    * Double Jump:
+    * Wall Jump:
+    * Melee Attack:
+    * Distance Attack:
+    * Dash:
+    * Climb:
+    * Drag:    
 
  * Dynamics
-
-## <strong>Cameras
-
-[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
-
-## <strong>Controls
-
-[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
+    * Jump + Dash: 
+    * Jump + Horizontal attack:
+    * Jump + Vertical attack:
