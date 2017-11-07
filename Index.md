@@ -25,6 +25,7 @@
    * Items and Skills 
    * Weapons
    * Movement and Physics  
+      * Camera
       * Controls  
       * Interaction between elements
 * Interface  
