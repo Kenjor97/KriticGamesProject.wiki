@@ -1,4 +1,4 @@
-# <strong>Blacksmith Fury (Provisonal name)
+# <strong>Blacksmith Fury 
 
 INTRODUCTION  
 
