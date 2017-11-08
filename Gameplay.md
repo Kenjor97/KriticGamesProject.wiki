@@ -21,13 +21,13 @@
  * Dynamics
     * **Jump + Dash**: The player can combine these 2 mechanics in order to move quickly and go to higher places, avoid enemies attacks, etc.  
     * **Jump + Dash + Melee attack**: The player can combine these 3 mechanics in order to attack enemies that are in higher places. 
-    * **Jump + Dash + Distance attack**:
+    * **Jump + Dash + Distance attack**:  
     * **Jump + Horizontal Distance attack**:
     * **Jump + Vertical Distance attack**:
     * **Jump + Melee attack**:
     * **Dash + Melee attack**: 
-    * **Dash + Distance attack: 
-    * **D
+    * **Dash + Horizontal Distance attack**: 
+    * **Dash + Vertical Distance attack**:  
     * **Crouch + Horizontal Distance attack**:
     * **Crouch + Vertical Distance attack**:   
     * **Crouch + Melee attack**: 
