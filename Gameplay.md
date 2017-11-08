@@ -13,7 +13,7 @@
     * **Distance Attack**: The character can throw his weapon and hit enemies. It causes 75 points of damage. This attack can be used in 8 directions: up, down, left, right, diagonal left-up, diagonal left-down, diagonal right-up and diagonal right-down. 
     * **Dash**: The character moves quickly to the left or to the right, and can avoid attacks, hazards, etc. It has a cooldown time for recover of 1 second (provisional). 
     * **Climb**: The character can climb stairs and ladders if is close, above or below.  
-    * **Drag**: The character can drag things like boxes. Also, he can activate levers and switches.  
+    * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.  
     * **Crouch**: The character can crouch and avoid enemies attacks, hazards, etc. He can't move if is crouching.     
 
 ***
