@@ -3,7 +3,7 @@
  * [Introduction](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction) 
  * [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay)  
  * [Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface)  
- * [Art]()
+ * [Art](https://github.com/Kenjor97/KriticGamesProject/wiki/Art)
    
 <strong>[Game Design Document](https://github.com/Kenjor97/KriticGamesProject/wiki/GDD)  
 <strong>[Level Design Document](https://github.com/Kenjor97/KriticGamesProject/wiki/Level-Design-Document)  
