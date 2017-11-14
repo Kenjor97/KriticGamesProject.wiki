@@ -16,14 +16,27 @@ There was a puppeteer who sold wood-maded puppets to the children of a kingdom. 
 ### Aesthetic
 Cartoon, 3D levels and 2D Characters  
 
-### Types of Fun
+### Types of Fun  
+Narrative: Conocer las historias y relatos que hay en el juego  
+Fantasy: juegos que proveen un mundo imaginario que puede ser más interesante que el mundo real.  
+Challenge: Derivan su diversión en tratar de sobreponerse a un reto difícil.    
+Progress:  Posibilidad de aprender nuevas habilidades.  
+
 
 ### Fundamental Rules 
 
-### Positive and Negative Feedback
+
+
+
+### Positive and Negative Feedback  
+
+
+
+
+
 ### Target
 International, +7 [(PEGI)](http://www.pegi.info/en/index)  
-Types of players we target: 
+Type of players we target: Explorer, they want to understand the game system, find all the secrets, explore everything, interact with the game space. 
 
 ### Platforms
 PC
