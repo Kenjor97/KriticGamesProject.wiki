@@ -84,10 +84,12 @@ Our game will have secret rooms. There will be forges, and when the player is na
 # <strong>Characters
 
 For more information about them, check the **Characters Datasheet**. 
-   * **The Blacksmith**: Gallus is the best blacksmith of the Kingdom. One day, he proposed the puppeteer to work together in new stuff, but the puppeteer rejected his proposal. Gallus continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Puppeteer creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
+   ### The Blacksmith  
+Gallus is the best blacksmith of the Kingdom. One day, he proposed the puppeteer to work together in new stuff, but the puppeteer rejected his proposal. Gallus continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Puppeteer creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
 Life Points: 250 
 
-   * **First Enemy**: The first enemy in the game is a wood-maded little puppet, that moves slow in a patrol. When it detects the player, it moves faster and attacks the player. It has 3 states: Patrol, Chase, Attack.  
+   ### First Enemy 
+The first enemy in the game is a wood-maded little puppet, that moves slow in a patrol. When it detects the player, it moves faster and attacks the player. It has 3 states: Patrol, Chase, Attack.  
 Detection distance: 1 meter  
 Attack Response/Cooldown time: 0.75 seconds  
 Detection time: 0.25 seconds   
@@ -96,7 +98,8 @@ Patrol time: 5 seconds
 Attack Points: 50 points  
 Life Points: 50 points  
 
-   * **Second Enemy**: It's a tin soldier with a weapon. He can stab or shoot the player. It is patrolling an area. It has 3 states: Patrol, Chase, Attack.    
+   ### Second Enemy  
+It's a tin soldier with a weapon. He can stab or shoot the player. It is patrolling an area. It has 3 states: Patrol, Chase, Attack.    
 Detection distance: 2 meters  
 Attack Response/Cooldown time: 1 second  
 Detection time: 0.25 seconds   
@@ -106,7 +109,8 @@ Attack Points: 100 points
 Life Points: 100 points  
 
  
-   * **Third Enemy**: It's a surprise box with a clown inside. The clown is hidden until the player touches the box. When the clown isn't hidden, the box will jump randomly all over an area 3 times.   
+   ### Third Enemy 
+It's a surprise box with a clown inside. The clown is hidden until the player touches the box. When the clown isn't hidden, the box will jump randomly all over an area 3 times.   
 No detection distance  
 Minimum jump distance: 0.5 meters per jump  
 Maximum jump distance: 2 meters per jump  
@@ -114,7 +118,8 @@ Attack points: 75 points
 Life Points: 125 points  
 
 
-   * **Fourth Enemy**: It's a wood-maded fat big guy that seems a willow. It has 3 states: Patrol, Chase, Attack.    
+   ### Fourth Enemy 
+It's a wood-maded fat big guy that seems a willow. It has 3 states: Patrol, Chase, Attack.    
 Detection distance: 3 meters  
 Attack Response/Cooldown time: 1.75 seconds  
 Detection time: 0.5 seconds  
@@ -124,7 +129,8 @@ Stun Time: 0.75 seconds
 Attack Points: 250 points  
 Life Points: 300 points  
 
-   * **First Boss**: It'ss a big head that seems a part of a trunk with two big fists. It gets angry when the player hits him. It has 3 states: Normal, Angry, Furious. The two fists are in two platforms. They can move an attack the player. It's stunned when he lost 50 per cent of life.         
+   ### First Boss 
+It'ss a big head that seems a part of a trunk with two big fists. It gets angry when the player hits him. It has 3 states: Normal, Angry, Furious. The two fists are in two platforms. They can move an attack the player. It's stunned when he lost 50 per cent of life.         
 Detection distance: 3 meters per fist  
 Attack Response/Cooldown time: 2 seconds (if angry, 0.25 secs)  
 Detection time: 1 second (if angry, 0.25 secs)   
@@ -132,7 +138,8 @@ Stun Time: 2 seconds
 Attack Points: 125 points  
 Life Points: 350 points  
 
-   * **Second Boss**: It is an wood-maded archer with a flower in the head, and it wears a leaves dress and the special boots. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
+   ### Second Boss 
+It is an wood-maded archer with a flower in the head, and it wears a leaves dress and the special boots. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
 Detection distance: 5 meters  
 Attack Response/Cooldown time: 0.75 seconds  
 Detection time: 0.25 seconds   
@@ -142,7 +149,8 @@ Stun Time: 0.55 seconds
 Attack Points: 75 points  
 Life Points: 400 points  
 
-   * **The Puppeteer**: He was good at his job. He created toys and puppetd for the choldren of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a vengeance. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
+   ### The Puppeteer 
+He was good at his job. He created toys and puppetd for the choldren of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a vengeance. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
 Detection distance: 7 meters  
 Attack Response/Cooldown time: 0.25 seconds  
 Detection time: 0.25 seconds   
