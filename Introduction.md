@@ -17,10 +17,10 @@ There was a puppeteer who sold wood-maded puppets to the children of a kingdom. 
 Cartoon, 3D levels and 2D Characters  
 
 ### Types of Fun  
-Narrative: Conocer las historias y relatos que hay en el juego  
-Fantasy: juegos que proveen un mundo imaginario que puede ser más interesante que el mundo real.  
-Challenge: Derivan su diversión en tratar de sobreponerse a un reto difícil.    
-Progress:  Posibilidad de aprender nuevas habilidades.  
+**Narrative**: Know the story and the lore of the game. 
+**Fantasy**: A game with an imaginary world that can be more interesting than the real world.  
+**Challenge**: The fun of beat a difficult challenge.      
+**Progress**: The possibility of know new habilities and skills.    
 
 
 ### Fundamental Rules 
@@ -36,7 +36,7 @@ Progress:  Posibilidad de aprender nuevas habilidades.
 
 ### Target
 International, +7 [(PEGI)](http://www.pegi.info/en/index)  
-Type of players we target: Explorer, they want to understand the game system, find all the secrets, explore everything, interact with the game space. 
+Type of players we target: **Explorer**, they want to understand the game system, find all the secrets, explore everything and interact with the game space. 
 
 ### Platforms
 PC
