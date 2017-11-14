@@ -16,11 +16,19 @@ There was a puppeteer who sold wood-maded puppets to the children of a kingdom. 
 ### Aesthetic
 Cartoon, 3D levels and 2D Characters  
 
+### Types of Fun
+
+### Fundamental Rules 
+
+### Positive and Negative Feedback
 ### Target
-International, +7 [(PEGI)](http://www.pegi.info/en/index)
+International, +7 [(PEGI)](http://www.pegi.info/en/index)  
+Types of players we target: 
 
 ### Platforms
 PC
+
+### 
 
 ### Computer Graphic Requirements
 Low
@@ -28,8 +36,10 @@ Low
 ### Controllers
 
  * Keyboard
- * Xbox 360
+ * Xbox 360  
 
+### Game Metric  
+The Measure of the game elements are meters (1:1). It will take 25 minutes (aprox) long to go through all the level we have. There will be some checkpoint rooms where the game is automatically saved. 
 ### Used Software  
 
  * Maya
@@ -37,6 +47,7 @@ Low
  * ZBrush
  * Photoshop
  * Unity
+ * Spine
 
 
 [Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
