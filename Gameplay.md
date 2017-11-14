@@ -132,7 +132,7 @@ Stun Time: 2 seconds
 Attack Points: 125 points  
 Life Points: 350 points  
 
-   * **Second Boss**: It is an wood-maded archer with a flower in the head, and it wears a leaves dress. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
+   * **Second Boss**: It is an wood-maded archer with a flower in the head, and it wears a leaves dress and the special boots. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
 Detection distance: 5 meters  
 Attack Response/Cooldown time: 0.75 seconds  
 Detection time: 0.25 seconds   
@@ -155,27 +155,46 @@ Life Points: 900 points
 
 # Items and Skills
 
-
+   * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.     
 
 
 
 
 # Weapons
 
+   * **Hammer**: It's the main weapon of the player. The player only can do the Melee attack with this weapon.   
+   * **Huge Hammer**: The player can achieve this weapon finding the secret foundry room. The player can do the Distance attack only with this weapon.  
 
 
 # Movement and Physics
 
 
 ### <strong>Camera System  
-
+The camera will be mostly a lateral scroll camera, with a camera-window (horizontal and vertical) Curb Camera motion. That means that the camera position will be pushed when the player hits the window edge. Also, the camera will have a speed-up-pull-zone smooth, that pulls the camera to catch up with player's speed after it crosses over window's edge. Also some camera movements will be manual, the player controls it.It happens when the player looks up or down.   
+When the player does the dash + distance attack or another dynamics like this one, the camera will have a gesture focus [Zooming (move forward/back) and tilting triggered by gameplay action] 
 
 ### <strong>Controls
+These are the original Controls. The player can change it.
+  * **WASD/arrow keys to move**: W to look up, A to move to the left, S to look down, D to move to the right. Same with the arrow keys. Also to move in menus (W / up arrow key to go up, S / Down arrow key to go down).  
+  * **Spacebar key** to jump. When the player has the skill, it can do the double jump pressing two times the Space.
+  * **Left Shift key** to dash.
+  * **E key** to do the melee attack. If the player mantains pressing the button for a second and it has the skill, it can do the Distance attack.
+  * **P key or Escape key** to pause the game.
+ * **Mouse and Mouse Left Click button** to move in menu screen. 
+  * **Enter key** to accept in menus.
+   * **Backspace key** to decline/ go back in menus.
 
-
+**For the Xbox 360 controller**:
+   * **Directional pad** to move (same as with the keyboard).
+   * **Left Stick** to move too. 
+   * **A button** to Jump. When the player has the skill, it can do the double jump pressing two times the A button.Also works to accept in menus. 
+   * **B button** to do the melee attack. If the player mantains pressing the button for a second and it has the skill, it can do the Distance attack. Also works to decline / go back in menus.
+   * **X Button** to dash.
+   * **START button** to pause the game. 
 
 ### <strong>Interaction between elements
 
-
+**The player** can interact with all the enemies, boxes over the levels, keys and switches.  
+Physics: Interact with the ground and walls of the levels. 
 
 
