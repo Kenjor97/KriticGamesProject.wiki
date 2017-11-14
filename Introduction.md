@@ -28,7 +28,7 @@ Cartoon, 3D levels and 2D Characters
 
 **Operational Rules** (the rules that will work during all the game)
  * **The player isn't moving at the beggining**  
- * **The Character **
+ * **The Character**
  * ****
 
 
@@ -37,10 +37,13 @@ Cartoon, 3D levels and 2D Characters
  * El jugador debe terminar los niveles sin quedarse sin puntos de vida.
  * Un impacto de un enemigo quita puntos de vida al jugador.
  * Si el jugador se queda sin puntos de vida, muere. 
- * Si el jugador muere, debe empezar desde el último punto de guardado. 
+ * Si el jugador muere, debe empezar desde el último punto de guardado.
+ * Si el jugador consigue matar al Boss final, el juguetero, se acaba el juego.  
  
 **Implicit Rules**  
-
+ * El jugador desconoce el número de enemigos que hay en el nivel, pero debemos esquivarlos o derrotarlos al menos con un punto de vida para poder superar el nivel. Matar al ñultimo
+ * 
+ *
 
 
 ### Positive and Negative Feedback  
