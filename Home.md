@@ -1,4 +1,4 @@
-# <strong>Blacksmith Fury 
+![](WikiResources/banner.png)
 
 INTRODUCTION  
 
