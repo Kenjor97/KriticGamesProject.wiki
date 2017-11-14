@@ -26,6 +26,14 @@ Cartoon, 3D levels and 2D Characters
 ### Fundamental Rules 
 
 
+**Operational Rules**
+ * **The player**  
+
+**Constitutive Rules** 
+
+ 
+**Implicit Rules**  
+
 
 
 ### Positive and Negative Feedback  
