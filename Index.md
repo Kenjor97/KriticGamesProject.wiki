@@ -12,16 +12,18 @@
    * [Controllers](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#controllers)
    * [Used Software](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#used-software)  
 * [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay)  
-   * Mechanics and Dynamics
-   * Game Flow  
-      * Microflow  
-   * Characters
-      * The Blacksmith (Gallus, provisional)
-      * First Enemy
-      * Second Enemy
-      * Third Enemy
-      * Fourth Enemy
-      * Boss  
+   * [Mechanics and Dynamics]
+   * [Game Flow]  
+      * [Microflow]  
+   * [Characters](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#characters)
+      * [The Blacksmith (Gallus, provisional)]()
+      * [First Enemy]()  
+      * [Second Enemy]()  
+      * [Third Enemy]()  
+      * [Fourth Enemy]()  
+      * [First Boss]()
+      * [Second Boss]()   
+      * [The Puppeteer]()   
    * Items and Skills 
    * Weapons
    * Movement and Physics  
