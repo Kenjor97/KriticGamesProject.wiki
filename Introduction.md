@@ -26,11 +26,18 @@ Cartoon, 3D levels and 2D Characters
 ### Fundamental Rules 
 
 
-**Operational Rules**
- * **The player**  
+**Operational Rules** (the rules that will work during all the game)
+ * **The player isn't moving at the beggining**  
+ * **The Character **
+ * ****
+
 
 **Constitutive Rules** 
-
+ * El jugador debe ir superando los niveles del juego, derrotando a los enemigos y superando sus obstáculos y plataformas.
+ * El jugador debe terminar los niveles sin quedarse sin puntos de vida.
+ * Un impacto de un enemigo quita puntos de vida al jugador.
+ * Si el jugador se queda sin puntos de vida, muere. 
+ * 
  
 **Implicit Rules**  
 
