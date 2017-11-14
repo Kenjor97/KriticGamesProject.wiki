@@ -1,4 +1,4 @@
-![](WikiResources/banner.png)
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/banner.png)
 
 INTRODUCTION  
 
