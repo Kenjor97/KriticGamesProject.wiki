@@ -12,33 +12,35 @@
    * [Controllers](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#controllers)
    * [Used Software](https://github.com/Kenjor97/KriticGamesProject/wiki/Introduction#used-software)  
 * [Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay)  
-   * [Mechanics and Dynamics]
-   * [Game Flow]  
-      * [Microflow]  
+   * [Mechanics and Dynamics](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#mechanics-and-dynamics)
+   * [Game Flow](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#game-flow)  
+      * [Microflow](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#microflow)  
    * [Characters](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#characters)
-      * [The Blacksmith (Gallus, provisional)]()
-      * [First Enemy]()  
-      * [Second Enemy]()  
-      * [Third Enemy]()  
-      * [Fourth Enemy]()  
-      * [First Boss]()
-      * [Second Boss]()   
-      * [The Puppeteer]()   
-   * Items and Skills 
-   * Weapons
-   * Movement and Physics  
-      * Camera
-      * Controls  
-      * Interaction between elements
-* Interface  
+      * [The Blacksmith (Gallus, provisional)](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#the-blacksmith)
+      * [First Enemy](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#first-enemy)  
+      * [Second Enemy](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#second-enemy)  
+      * [Third Enemy](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#third-enemy)  
+      * [Fourth Enemy](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#fourth-enemy)  
+      * [First Boss](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#first-boss)
+      * [Second Boss](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#second-boss)   
+      * [The Puppeteer](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#the-puppeteer)   
+   * [Items and Skills](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#items-and-skills) 
+   * [Weapons](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#weapons)
+   * [Movement and Physics](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#movement-and-physics)  
+      * [Camera](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#camera-system)
+      * [Controls](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#controls)  
+      * [Interaction between elements](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#interaction-between-elements)
+* [Interface]()  
 
-   * Flowchart
-   * Title Screen
-   * Menu
-   * Game
-   * Pause
-   * Settings
-   * Extras
-* Art
-   * 2D Art  
-   * 3D Art
+   * [Flowchart]()
+   * [Title Screen]()
+   * [Menu]()
+   * [Game]()
+   * [Pause]()
+   * [Settings]()
+   * [Extras]()
+* [Art]()
+   * [2D Art]()  
+   * [3D Art]()
+   * [Audio and Audio Effects]()
+   * [FX]()
