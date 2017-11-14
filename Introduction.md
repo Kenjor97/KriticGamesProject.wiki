@@ -11,7 +11,7 @@ _Blacksmith Fury_ is a videogame in which we controll Gallus, a blacksmith whose
 2.5D Platform-Adventure, Metroidvania
 
 ### Synopsis  
-There was a puppeteer who sold wood-maded puppets to the children of a kingdom. One day, a blacksmith came to the kingdom and asked the puppeteer to work together in iron-maded puppets, but the puppeteer rejected his offer. Then, the blacksmith decided to make the iron-maded puppets by himself. The children were pleased with the new toys, and they forgot of the wood-maded puppets. The puppeteer was so angry, and decided to get revenge. He created thousands of evil puppets with dark powers who could rust the iron. The puppeteer proclaimed himself the king of the Kingdom of the Puppets. Now, you're the blacksmith, and you have to defend the kingdom from the Puppeteer and his evil puppets.  
+There was a toys maker who sold wood-maded toys to the children of a kingdom. One day, a blacksmith came to the kingdom and asked the toys maker to work together in iron-maded toys, but the toys maker rejected his offer. Then, the blacksmith decided to make the iron-maded toys by himself. The children were pleased with the new toys, and they forgot of the wood-maded toys. The toys maker was so angry, and decided to get revenge. He created thousands of evil toys with dark powers who could rust the iron. The toys maker proclaimed himself the king of the Kingdom of the Toys. Now, you're the blacksmith, and you have to defend the kingdom from the toys maker and his evil toys.  
 
 ### Aesthetic
 Cartoon, 3D levels and 2D Characters  
