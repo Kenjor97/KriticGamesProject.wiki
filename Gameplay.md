@@ -149,8 +149,8 @@ Stun Time: 0.55 seconds
 Attack Points: 75 points  
 Life Points: 400 points  
 
-   ### The Puppeteer 
-He was good at his job. He created toys and puppetd for the choldren of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a vengeance. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
+   ### The toy maker
+He was good at his job. He created toys and puppetd for the choldren of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a revenge. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
 Detection distance: 7 meters  
 Attack Response/Cooldown time: 0.25 seconds  
 Detection time: 0.25 seconds   
