@@ -88,6 +88,9 @@ For more information about them, check the **Characters Datasheet**.
 Smith is the best blacksmith of the Kingdom. One day, he proposed the Toy Maker to work together in new stuff, but the puppeteer rejected his proposal. Smith continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Toy Maker creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
 Life Points: 350 
 
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/ConceptArt/concept_character_01.png)
+
    ### First Enemy 
 The first enemy in the game is a wood-maded little puppet, that moves slow in a patrol. When it detects the player, it moves faster and attacks the player. It has 3 states: Patrol, Chase, Attack.  
 Detection distance: 1 meter  
@@ -108,6 +111,8 @@ Patrol time: 5 seconds
 Attack Points: 100 points  
 Life Points: 100 points  
 
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/tin_soldier.PNG)
  
    ### Third Enemy 
 It's a surprise box with a clown inside. The clown is hidden until the player touches the box. When the clown isn't hidden, the box will jump randomly all over an area 3 times.   
@@ -138,6 +143,7 @@ Stun Time: 2 seconds
 Attack Points: 125 points  
 Life Points: 350 points  
 
+
    ### Second Boss 
 It is an wood-maded archer with a flower in the head, and it wears a leaves dress and the special boots. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
 Detection distance: 5 meters  
@@ -161,15 +167,18 @@ Attack Points: 175 points
 Life Points: 900 points  
 
 
-# Items and Skills
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.PNG)
 
-   * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.     
+# Items and Power ups
+
+   * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.   
+   * **Keys**: The player needs these keys to open locked rooms.  
 
 
 # Weapons
 
    * **Hammer**: It's the main weapon of the player. The player only can do the Melee attack with this weapon.   
-   * **Huge Hammer**: The player can achieve this weapon finding the secret foundry room. The player can do the Distance attack only with this weapon.  
+   * **Huge Hammer**: The player can achieve this weapon and do the Distance attack only with this weapon.  
 
 
 # Movement and Physics
@@ -177,7 +186,12 @@ Life Points: 900 points
 
 ### <strong>Camera System  
 The camera will be mostly a lateral scroll camera, with a camera-window (horizontal and vertical) Curb Camera motion. That means that the camera position will be pushed when the player hits the window edge. Also, the camera will have a speed-up-pull-zone smooth, that pulls the camera to catch up with player's speed after it crosses over window's edge. Also some camera movements will be manual, the player controls it.It happens when the player looks up or down.   
-When the player does the dash + distance attack or another dynamics like this one, the camera will have a gesture focus [Zooming (move forward/back) and tilting triggered by gameplay action]. 
+  
+![](https://lh3.googleusercontent.com/yn23Ouo2lKNXMDQv8wAngFVt2pzkhm-NUcC5zxxFLmBS7_HfB2cDarM3AMBl_P3mf2margE7yPKV6iHsuAS0GdL8-BhTtKWI5cyYTolokoIMYedugyW1p0tKf1kUM2DLoC7kW6A)
+
+
+
+![](https://lh5.googleusercontent.com/PafvPnmjywmFMO_hrerI6mbmLjA7I5-aYt6fXgZcRt7iSzOgyh7uJtrhfTARF0pGeot3BBpebVyen9aiR33lR9A4CnO-DR0Y5D8n6vPlbL4mPDzglcnTMbSFVZJRc9RmbWEC3pk)
 
 ### <strong>Controls
 These are the original Controls. The player can change it.
