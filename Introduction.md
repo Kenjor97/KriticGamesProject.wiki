@@ -24,7 +24,7 @@ Cartoon, 3D levels and 2D Characters
 **Fantasy**: A game with an imaginary world that can be more interesting than the real world.  
 **Challenge**: The fun of beat a difficult challenge.      
 **Progress**: The possibility of know new habilities and skills.    
-
+**Cause Pain**: Destroy, damage or kill are ways to show domination or superiority.
 
 ### Fundamental Rules 
 
