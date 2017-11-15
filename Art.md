@@ -18,6 +18,9 @@
 
 
  * **The Blacksmith**
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/ConceptArt/concept_character_01.png)
+
      * Name: Smith  
      * Age: 32
      * Place of Birth: Unknown
@@ -33,6 +36,8 @@
 
 
  * **The Toy Maker**
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.png)
 
      * Name: Unknwon
      * Age: 50
