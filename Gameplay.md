@@ -86,7 +86,7 @@ Our game will have secret rooms. There will be forges, and when the player is na
 For more information about them, check the **Characters Datasheet**. 
    ### The Blacksmith  
 Smith is the best blacksmith of the Kingdom. One day, he proposed the puppeteer to work together in new stuff, but the puppeteer rejected his proposal. Smith continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Puppeteer creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
-Life Points: 250 
+Life Points: 350 
 
    ### First Enemy 
 The first enemy in the game is a wood-maded little puppet, that moves slow in a patrol. When it detects the player, it moves faster and attacks the player. It has 3 states: Patrol, Chase, Attack.  
