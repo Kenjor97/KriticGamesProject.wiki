@@ -46,5 +46,6 @@
 ### Extras
 
 
+[Go to Art](https://github.com/Kenjor97/KriticGamesProject/wiki/Art)  
 
-
+[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
