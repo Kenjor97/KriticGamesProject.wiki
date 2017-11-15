@@ -85,6 +85,6 @@ The Measure of the game elements are meters (1:1). It will take 25 minutes (apro
  * Unity
  * Spine
 
-
-[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)
-
+[Go to Gameplay](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay)
+  
+[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)  
