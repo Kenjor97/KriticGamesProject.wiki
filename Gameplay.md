@@ -77,8 +77,7 @@ We designed the game trying to make it challenging and fun for our target. In or
 
 ### Microflow
 
-Our game will have secret rooms. There will be forges, and when the player is naer, can interact with them. If the player press a button, there will appear buttons to press in order, QTEs. If the player does it well, he will achieve new weapons or more life points. 
-
+In our game, the bosses will function as microflow parts. The bosses will be alone in different rooms, and when the player arrives to that rooms, they will fight to death in a one vs one combat. The bosses will have different patterns that the player has to discover to defeat them. 
 
 
 # <strong>Characters
@@ -202,7 +201,7 @@ These are the original Controls. The player can change it.
   * **Left Shift key** to dash.
   * **E key** to do the melee attack. If the player mantains pressing the button for a second and it has the skill, it can do the Distance attack.
   * **P key or Escape key** to pause the game.
- * **Mouse and Mouse Left Click button** to move in menu screen. 
+ * **Mouse and Mouse Left Click button** to move in menu screen. Also the player can attack with the Left Click button, just like with the E key.  
   * **Enter key** to accept in menus.
    * **Backspace key** to decline/ go back in menus.
 
