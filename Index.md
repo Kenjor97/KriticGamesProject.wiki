@@ -47,3 +47,4 @@
    * [3D Art](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#art-3d)
    * [Audio and Audio Effects](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#audio-and-audio-effects)
    * [FX](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#fx)
+   * [Characters Datasheet](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#characters-datasheet)
