@@ -59,3 +59,11 @@
 
 
 ![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.png)
+  
+
+
+
+[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)  
+
+
+[Go to Home](https://github.com/Kenjor97/KriticGamesProject/wiki)
