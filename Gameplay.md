@@ -121,6 +121,7 @@ Maximum jump distance: 2 meters per jump
 Attack points: 75 points  
 Life Points: 125 points  
 
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/clown_box.png)
 
    ### Fourth Enemy 
 It's a wood-maded fat big guy that seems a willow. It has 3 states: Patrol, Chase, Attack.    
