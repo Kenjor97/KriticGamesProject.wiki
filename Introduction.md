@@ -57,7 +57,9 @@ Cartoon, 3D levels and 2D Characters
 
 ### Target
 International, +7 [(PEGI)](http://www.pegi.info/en/index)  
-Type of players we target: **Explorer**, they want to understand the game system, find all the secrets, explore everything and interact with the game space. 
+Type of players we target: 
+**Killer**: They love to sow destruction, so games that are high in carnage, action, and destructible environments.
+**Explorer**: They want to understand the game system, find all the secrets, explore everything and interact with the game space. 
 
 ### Platforms
 PC
