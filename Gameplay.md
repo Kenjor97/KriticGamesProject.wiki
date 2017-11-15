@@ -216,8 +216,7 @@ These are the original Controls. The player can change it.
 
 ### <strong>Interaction between elements
 
-**The player** can interact with all the enemies, boxes over the levels, keys and switches.  
-Physics: Interact with the ground and walls of the levels. 
+**The player** can interact with all the enemies, it can hit them, an they can hit the player. The player can activate switches. The player can throw the huge hammer. The huge hammer and the normal hammer hit the enemies. All the characters touch the ground. The player can grab the keys. The player can touch walls and platforms. The player can grab the special boots.   
 
 
 [Go to Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface)  
