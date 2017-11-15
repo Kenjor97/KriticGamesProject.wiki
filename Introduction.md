@@ -3,9 +3,12 @@
 _Blacksmith Fury_ is a videogame in which we controll Smith, a blacksmith whose worst enemy is The Puppeteer, who created evil puppets in order to rule the Kingdom. Smith, using awesome weapons and items that he created, pretends to defeat the Puppeteer and save all the people from the evil creatures.  
   
 ### Game Features  
- * _Simple but fun_: Our point is to make a simple game, not a rule-breaker, but it **must** to be fun to play. We decided to concentrate our effort in that.
- * _Fancy_: We want to keep it elegant, with no bugs, with no problems, and very well thought, that every enemy, every element, every prop, everything, is in the right place. 
- * Dynamism: We designed the game thinking in made it quick, but challenging. The levels are dynamic, all of them are related and you can explore all the levels, or not.  
+* _Simple but fun_: Our point is to make a simple game, not a rule-breaker, but it **must** to be fun to play. We decided to concentrate our effort in that.
+* _Fancy_: We want to keep it elegant, with no bugs, with no problems, and very well thought, that every enemy, every element, every prop, everything, is in the right place. 
+* Dynamism: We designed the game thinking in made it quick, but challenging. The levels are dynamic, all of them are related and you can explore all the levels, or not.  
+* 2D Characters and 3D scenaries.
+* Medieval environment.
+* Run, jump, get powerups, destroy props, kill enemies and save the kingdom!
   
 ### Genre  
 2.5D Platform-Adventure, Metroidvania
