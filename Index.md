@@ -36,7 +36,7 @@
 * [Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface)  
 
    * [Flowchart](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#flowchart)
-   * [Title Screen]https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#title-screen)
+   * [Title Screen](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#title-screen)
    * [Menu](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#menu)
    * [Game](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#gameplay)
    * [Pause](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface#pause)
