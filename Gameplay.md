@@ -220,3 +220,7 @@ These are the original Controls. The player can change it.
 Physics: Interact with the ground and walls of the levels. 
 
 
+[Go to Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface)  
+
+
+[Return to Index](https://github.com/Kenjor97/KriticGamesProject/wiki/Index)  
