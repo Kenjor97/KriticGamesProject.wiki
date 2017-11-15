@@ -112,7 +112,7 @@ Attack Points: 100 points
 Life Points: 100 points  
 
 
-![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/tin_soldier.PNG)
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/tin_soldier.png)
  
    ### Third Enemy 
 It's a surprise box with a clown inside. The clown is hidden until the player touches the box. When the clown isn't hidden, the box will jump randomly all over an area 3 times.   
@@ -166,10 +166,12 @@ Stun Time: 0.5 seconds
 Attack Points: 175 points  
 Life Points: 900 points  
 
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.png)  
 
-![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.PNG)
+
 
 # Items and Power ups
+
 
    * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.   
    * **Keys**: The player needs these keys to open locked rooms.  
