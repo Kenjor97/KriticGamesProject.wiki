@@ -27,7 +27,7 @@
       * [First Boss](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#first-boss)
       * [Second Boss](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#second-boss)   
       * [The Toy Maker](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#the-toy-maker)   
-   * [Items and Skills](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#items-and-skills) 
+   * [Items and Power Ups](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#items-and-power-ups) 
    * [Weapons](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#weapons)
    * [Movement and Physics](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#movement-and-physics)  
       * [Camera](https://github.com/Kenjor97/KriticGamesProject/wiki/Gameplay#camera-system)
