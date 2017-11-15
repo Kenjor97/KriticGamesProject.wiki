@@ -19,7 +19,7 @@
 
  * **The Blacksmith**
 
-![](https://github.com/Kenjor97/KriticGamesProject/blob/master/ConceptArt/concept_character_01.png)
+
 
      * Name: Smith  
      * Age: 32
@@ -35,9 +35,13 @@
      * Flaws: He doesn't run so much. He han't a lot of health. He's very risky and stubborn. 
 
 
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/ConceptArt/concept_character_01.png)    
+
+
+
  * **The Toy Maker**
 
-![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.png)
 
      * Name: Unknwon
      * Age: 50
@@ -51,3 +55,7 @@
 
 
      * Flaws: He has too confidence in his powers. He's very risky and stubborn. 
+
+
+
+![](https://github.com/Kenjor97/KriticGamesProject/blob/master/WikiResources/toymaker.png)
