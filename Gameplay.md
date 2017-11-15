@@ -85,7 +85,7 @@ Our game will have secret rooms. There will be forges, and when the player is na
 
 For more information about them, check the **Characters Datasheet**. 
    ### The Blacksmith  
-Smith is the best blacksmith of the Kingdom. One day, he proposed the puppeteer to work together in new stuff, but the puppeteer rejected his proposal. Smith continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Puppeteer creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
+Smith is the best blacksmith of the Kingdom. One day, he proposed the Toy Maker to work together in new stuff, but the puppeteer rejected his proposal. Smith continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Toy Maker creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
 Life Points: 350 
 
    ### First Enemy 
@@ -99,7 +99,7 @@ Attack Points: 50 points
 Life Points: 50 points  
 
    ### Second Enemy  
-It's a tin soldier with a weapon. He can stab or shoot the player. It is patrolling an area. It has 3 states: Patrol, Chase, Attack.    
+It's a tin soldier with a bayonet. He can stab or shoot the player. It is patrolling an area. It has 3 states: Patrol, Chase, Attack.    
 Detection distance: 2 meters  
 Attack Response/Cooldown time: 1 second  
 Detection time: 0.25 seconds   
@@ -130,7 +130,7 @@ Attack Points: 250 points
 Life Points: 300 points  
 
    ### First Boss 
-It'ss a big head that seems a part of a trunk with two big fists. It gets angry when the player hits him. It has 3 states: Normal, Angry, Furious. The two fists are in two platforms. They can move an attack the player. It's stunned when he lost 50 per cent of life.         
+It's a big head that seems a part of a trunk with two big fists. It gets angry when the player hits him. It has 3 states: Normal, Angry, Furious. The two fists are in two platforms. They can move an attack the player. It's stunned when he lost 50 per cent of life.         
 Detection distance: 3 meters per fist  
 Attack Response/Cooldown time: 2 seconds (if angry, 0.25 secs)  
 Detection time: 1 second (if angry, 0.25 secs)   
@@ -150,7 +150,7 @@ Attack Points: 75 points
 Life Points: 400 points  
 
    ### The toy maker
-He was good at his job. He created toys and puppetd for the choldren of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a revenge. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
+He was good at his job. He created toys and puppets for the children of the Kingdom. When the people of the Kingdom started to forget about him and his creatures, he was so furious and planned a revenge. Is the final boss. He has a stick, and can attack with it (melee and distance attack). Also, he can create wood boards and throw them to the player. He has 3 states: First attack, Second attack, Chase.  
 Detection distance: 7 meters  
 Attack Response/Cooldown time: 0.25 seconds  
 Detection time: 0.25 seconds   
@@ -166,8 +166,6 @@ Life Points: 900 points
    * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.     
 
 
-
-
 # Weapons
 
    * **Hammer**: It's the main weapon of the player. The player only can do the Melee attack with this weapon.   
@@ -179,7 +177,7 @@ Life Points: 900 points
 
 ### <strong>Camera System  
 The camera will be mostly a lateral scroll camera, with a camera-window (horizontal and vertical) Curb Camera motion. That means that the camera position will be pushed when the player hits the window edge. Also, the camera will have a speed-up-pull-zone smooth, that pulls the camera to catch up with player's speed after it crosses over window's edge. Also some camera movements will be manual, the player controls it.It happens when the player looks up or down.   
-When the player does the dash + distance attack or another dynamics like this one, the camera will have a gesture focus [Zooming (move forward/back) and tilting triggered by gameplay action] 
+When the player does the dash + distance attack or another dynamics like this one, the camera will have a gesture focus [Zooming (move forward/back) and tilting triggered by gameplay action]. 
 
 ### <strong>Controls
 These are the original Controls. The player can change it.
