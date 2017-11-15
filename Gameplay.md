@@ -175,7 +175,8 @@ Life Points: 900 points
 
    * **Special Boots**: The player can achieve this special item killing the second boss. The player can do the Double Jump and the Wall Jump only when he has this item.   
    * **Keys**: The player needs these keys to open locked rooms.  
-
+   * **Boxes**: The player can destroy these boxes. Inside them, will be the little hammers.
+   * **Litlle hammer**: When the player destroys a box, a little hammer will appear. These hammers gives heañth to the player.
 
 # Weapons
 
@@ -216,7 +217,7 @@ These are the original Controls. The player can change it.
 
 ### <strong>Interaction between elements
 
-**The player** can interact with all the enemies, it can hit them, an they can hit the player. The player can activate switches. The player can throw the huge hammer. The huge hammer and the normal hammer hit the enemies. All the characters touch the ground. The player can grab the keys. The player can touch walls and platforms. The player can grab the special boots.   
+**The player** can interact with all the enemies, it can hit them, an they can hit the player. The player can activate switches. The player can throw the huge hammer. The huge hammer and the normal hammer hit the enemies. All the characters touch the ground. The player can grab the keys. The player can touch walls and platforms. The player can grab the special boots. The player can destroy the boxes over the levels and pick up the little hammers that give him health.    
 
 
 [Go to Interface](https://github.com/Kenjor97/KriticGamesProject/wiki/Interface)  
