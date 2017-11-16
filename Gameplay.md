@@ -22,7 +22,7 @@
 
     * Unlockable mechanics
  
-       * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
+       * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
     
        * **Wall Jump**: If the character is near from a wall, touching it, he can jump to the opposite direction of the wall. For example, if the character is touching a left wall, the wall jump impulses him to the right in a diagonal movement. If the character is in the ground, he can do a normal jump and then a wall jump. He can't do a wall jump if isn't in the air first. This mechanic can be unlocked if the player gets the special boots. The character can do the wall jump in the same wall, like in Super Meat Boy. The character will slide while is touching a wall and he isn't on the ground. The character has a different animation when he touches a wall.     
        
