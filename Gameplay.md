@@ -116,7 +116,7 @@ In our game, the bosses will function as microflow parts. The bosses will be alo
 
 # <strong>Characters
 
-For more information about them, check the [Characters Datashet](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#characters-datasheet). 
+For more information about them, check the [Characters Datasheet](https://github.com/Kenjor97/KriticGamesProject/wiki/Art#characters-datasheet). 
    ### The Blacksmith  
 Smith is the best blacksmith of the Kingdom. One day, he proposed the Toy Maker to work together in new stuff, but the puppeteer rejected his proposal. Smith continued with his plan alone, and created new cool toys for the kids of the Kingdom, and new mechanic things that made the grown ups work easier. He was so happy, until the day that the Toy Maker creatures attacked the Kingdom's people. He felt guilty, and decided to fight the creatures and its creator.  
 Life Points: 350 
