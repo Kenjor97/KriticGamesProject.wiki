@@ -28,7 +28,7 @@ Cartoon, 3D levels and 2D Characters
 
 ### Fundamental Rules 
 
- * The player has to finish the levels defeating, killing the enemies, overcoming the hazards and platforms.
+ * The player has to finish the levels killing the enemies, overcoming the hazards and overtake platforms.
  * The player has to finish the levels without running out of life points.
  * An enemy hit takes away some player's life points.
  * If the player runs out of life points, it dies. Game Over. 
