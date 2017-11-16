@@ -34,7 +34,7 @@ Cartoon, 3D levels and 2D Characters
  * If the player runs out of life points, it dies. Game Over. 
  * If the player dies, it has to start again from the last checkpoint.
  * If the player kills the final boss, the toy maker, wins and the game is over.    
- * The player doesn't know the number of enemies that are in the level, but it has to kill them at least with a life point in order to finish the level. The player must kill the final boss, the toy maker.  
+ * The player doesn't know the number of enemies that are in the level, but it has to kill them in order to finish the level. The player must kill the final boss, the toy maker.  
  * The player doesn't know the number of hazards and platforms of the level, but it has to overcome all of them to finish the levels.
  * Some enemies have keys that the player needs to finish the levels. Without these keys, the player can't finish the game.
  * If a hazard touches the player, the player dies. 
