@@ -5,16 +5,31 @@
 ***
 
  * Mechanics
-    * **Run**: The character moves at a constant speed. He can go to the left and to the right. This mechanic can be used from the beginning of the game. It has a 1 second cooldown time when you stop doing it, and a 0.5 second time of response (provisional, we need to test it).  
-    * **Jump**: The character jumps, and can go to higher platforms, or other places, in order to not die or continue on a path. This mechanic can be used from the beginning of the game. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The charachter jumps 1.5 meters (provisional) up  in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction), in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
-    * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.       
+
+     * Basic mechanics
+
+       * **Run**: The character moves at a constant speed. He can go to the left and to the right. This mechanic can be used from the beginning of the game. It has a 1 second cooldown time when you stop doing it, and a 0.5 second time of response (provisional, we need to test it). 
+
+       * **Jump**: The character jumps, and can go to higher platforms, or other places, in order to not die or continue on a path. This mechanic can be used from the beginning of the game. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The charachter jumps 1.5 meters (provisional) up  in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction), in a diagonal movement. The diagonal movement is more long if the player was running before jumping.    
+
+      * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).
+    * **Climb**: The character can climb stairs and ladders if is close, above or below.
+
+    * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.
+
+    * **Crouch**: The character can crouch and avoid enemies attacks, hazards, etc. He can't move if is crouching.
+
+    * Unlockable mechanics
+ 
+    * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
+    
     * **Wall Jump**: If the character is near from a wall, touching it, he can jump to the opposite direction of the wall. For example, if the character is touching a left wall, the wall jump impulses him to the right in a diagonal movement. If the character is in the ground, he can do a normal jump and then a wall jump. He can't do a wall jump if isn't in the air first. This mechanic can be unlocked if the player gets the special boots. The character can do the wall jump in the same wall, like in Super Meat Boy. The character will slide while is touching a wall and he isn't on the ground. The character has a different animation when he touches a wall.     
-    * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).   
-    * **Ranged Attack**: The character can throw his weapon and hit enemies. It causes 75 points of damage. This attack can be used in 8 directions: up, down, left, right, diagonal left-up, diagonal left-down, diagonal right-up and diagonal right-down. The weapon is thrown 1.5 meters (provisional) away from the character. The player can move while the weapon returns back to him. It has a cooldown time for recover of 0.5 seconds (provisional, we have to test it). It can move the enemies to reduce the distance from the player.     
-    * **Dash**: The character moves quickly to the left or to the right, and can avoid attacks, hazards, etc. It has a cooldown time for recover of 1 second (provisional, we have to test it). 
-    * **Climb**: The character can climb stairs and ladders if is close, above or below.  
-    * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.  
-    * **Crouch**: The character can crouch and avoid enemies attacks, hazards, etc. He can't move if is crouching.     
+       
+    * **Distance Attack**: The character can throw his weapon and hit enemies. It causes 75 points of damage. This attack can be used in 8 directions: up, down, left, right, diagonal left-up, diagonal left-down, diagonal right-up and diagonal right-down. The weapon is thrown 1.5 meters (provisional) away from the character. The player can move while the weapon returns back to him. It has a cooldown time for recover of 0.5 seconds (provisional, we have to test it). It can move the enemies to reduce the distance from the player.  
+   
+    * **Dash**: The character moves quickly to the left or to the right, and can avoid attacks, hazards, etc. It has a cooldown time for recover of 1 second (provisional, we have to test it).
+    
+         
 
 ***
 
