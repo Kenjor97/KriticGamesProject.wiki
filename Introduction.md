@@ -1,6 +1,6 @@
 # <strong>Introduction
 ### Game Concept  
-_Blacksmith Fury_ is a videogame in which we controll Smith, a blacksmith whose worst enemy is The Puppeteer, who created evil puppets in order to rule the Kingdom. Smith, using awesome weapons and items that he created, pretends to defeat the Puppeteer and save all the people from the evil creatures.  
+_Blacksmith Fury_ is a videogame in which we controll Smith, a blacksmith whose worst enemy is The Puppeteer, who created evil puppets in order to rule the Kingdom. Smith, using awesome weapons and items that he created, pretends to defeat the toy maker and save all the people from the evil creatures.  
   
 ### Game Features  
 * _Simple but fun_: Our point is to make a simple game, not a rule-breaker, but it **must** to be fun to play. We decided to concentrate our effort in that.
