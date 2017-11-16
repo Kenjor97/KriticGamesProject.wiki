@@ -14,7 +14,7 @@
 
        * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).
 
-       * **Climb**: The character can climb ladders if is near, above or below.
+       * **Climb**: The character can climb ladders if is near to them, above or below.
 
        * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.
 
