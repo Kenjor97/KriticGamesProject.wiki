@@ -12,22 +12,22 @@
 
        * **Jump**: The character jumps, and can go to higher platforms, or other places, in order to not die or continue on a path. This mechanic can be used from the beginning of the game. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The charachter jumps 1.5 meters (provisional) up  in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction), in a diagonal movement. The diagonal movement is more long if the player was running before jumping.    
 
-      * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).
-    * **Climb**: The character can climb stairs and ladders if is close, above or below.
+       * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).
+       * **Climb**: The character can climb stairs and ladders if is close, above or below.
 
-    * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.
+       * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.
 
-    * **Crouch**: The character can crouch and avoid enemies attacks, hazards, etc. He can't move if is crouching.
+       * **Crouch**: The character can crouch and avoid enemies attacks, hazards, etc. He can't move if is crouching.
 
     * Unlockable mechanics
  
-    * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
+       * **Double Jump**: The character jumps twice, one jump is in the air.The value of the double jump is the double of a normal jump. This mechanic can be unlocked if the player gets the special boots. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The character jumps 3 meters (provisional) in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction) in a diagonal movement. The diagonal movement is more long if the player was running before jumping.   
     
-    * **Wall Jump**: If the character is near from a wall, touching it, he can jump to the opposite direction of the wall. For example, if the character is touching a left wall, the wall jump impulses him to the right in a diagonal movement. If the character is in the ground, he can do a normal jump and then a wall jump. He can't do a wall jump if isn't in the air first. This mechanic can be unlocked if the player gets the special boots. The character can do the wall jump in the same wall, like in Super Meat Boy. The character will slide while is touching a wall and he isn't on the ground. The character has a different animation when he touches a wall.     
+       * **Wall Jump**: If the character is near from a wall, touching it, he can jump to the opposite direction of the wall. For example, if the character is touching a left wall, the wall jump impulses him to the right in a diagonal movement. If the character is in the ground, he can do a normal jump and then a wall jump. He can't do a wall jump if isn't in the air first. This mechanic can be unlocked if the player gets the special boots. The character can do the wall jump in the same wall, like in Super Meat Boy. The character will slide while is touching a wall and he isn't on the ground. The character has a different animation when he touches a wall.     
        
-    * **Distance Attack**: The character can throw his weapon and hit enemies. It causes 75 points of damage. This attack can be used in 8 directions: up, down, left, right, diagonal left-up, diagonal left-down, diagonal right-up and diagonal right-down. The weapon is thrown 1.5 meters (provisional) away from the character. The player can move while the weapon returns back to him. It has a cooldown time for recover of 0.5 seconds (provisional, we have to test it). It can move the enemies to reduce the distance from the player.  
+       * **Distance Attack**: The character can throw his weapon and hit enemies. It causes 75 points of damage. This attack can be used in 8 directions: up, down, left, right, diagonal left-up, diagonal left-down, diagonal right-up and diagonal right-down. The weapon is thrown 1.5 meters (provisional) away from the character. The player can move while the weapon returns back to him. It has a cooldown time for recover of 0.5 seconds (provisional, we have to test it). It can move the enemies to reduce the distance from the player.  
    
-    * **Dash**: The character moves quickly to the left or to the right, and can avoid attacks, hazards, etc. It has a cooldown time for recover of 1 second (provisional, we have to test it).
+       * **Dash**: The character moves quickly to the left or to the right, and can avoid attacks, hazards, etc. It has a cooldown time for recover of 1 second (provisional, we have to test it).
     
          
 
@@ -35,23 +35,41 @@
 
  * Dynamics
     * **Jump + Dash**: The player can combine these 2 mechanics in order to move quickly and go to higher places, avoid enemies attacks, etc.  
+
     * **Jump + Dash + Melee attack**: The player can combine these 3 mechanics in order to attack enemies that are in higher places. It has a different melee attack animation. This combination gives the melee attack more damage points (100 points, provisional).  
-    * **Jump + Dash + Distance attack**: The player can combine these 3 mechanics in order to attack enemies and avoid attacks at the same time. It has a different distance attack animation. This combination gives the distance attack more damage points (125 points, provisional). The weapon is thrown 2.5 meters (provisional) away from the character.      
+
+    * **Jump + Dash + Distance attack**: The player can combine these 3 mechanics in order to attack enemies and avoid attacks at the same time. It has a different distance attack animation. This combination gives the distance attack more damage points (125 points, provisional). The weapon is thrown 2.5 meters (provisional) away from the character. 
+     
     * **Jump + Horizontal Distance attack**: The player can do this and kill enemies that are in higher places. It has a different distance attack than the normal one.  
+
     * **Jump + Vertical Distance attack**: The player can do this and kill enemies that are in higher places and distanced. It has a different distance attack than the normal one.  
+
     * **Jump + Melee attack**:The player can do this and kill enemies that are in higher places.  
-    * **Dash + Melee attack**: It does the same that the Jump + Dash + Melee attack without the jump.  It has a different melee attack animation. This combination gives the melee attack more damage points (100 points, provisional).      
-    * **Dash + Horizontal Distance attack**: It does the same that the Jump + Dash + Horizontal Distance attack without the jump. This combination gives the distance attack more damage points (125 points, provisonal).        
-    * **Dash + Vertical Distance attack**: It does the same that the Jump + Dash + Vertical Distance attack without the jump. This combination gives the distance attack more damage points (125 points, provisional).          
+
+    * **Dash + Melee attack**: It does the same that the Jump + Dash + Melee attack without the jump.  It has a different melee attack animation. This combination gives the melee attack more damage points (100 points, provisional).  
+    
+    * **Dash + Horizontal Distance attack**: It does the same that the Jump + Dash + Horizontal Distance attack without the jump. This combination gives the distance attack more damage points (125 points, provisonal).  
+      
+    * **Dash + Vertical Distance attack**: It does the same that the Jump + Dash + Vertical Distance attack without the jump. This combination gives the distance attack more damage points (125 points, provisional). 
+         
     * **Crouch + Horizontal Distance attack**: It has a different distance animation. The player can avoid enemies attacks and attack at the same time to enemies that are in higher places and distanced.  
-    * **Crouch + Vertical Distance attack**: It has a different distance animation. The player can avoid enemies attacks and attack at the same time to enemies that are distanced more than 1 meter.       
-    * **Crouch + Melee attack**:It has a different distance animation. The player can avoid enemies attacks and attack at the same time.           
+
+    * **Crouch + Vertical Distance attack**: It has a different distance animation. The player can avoid enemies attacks and attack at the same time to enemies that are distanced more than 1 meter.      
+ 
+    * **Crouch + Melee attack**:It has a different distance animation. The player can avoid enemies attacks and attack at the same time. 
+          
     * **Jump + Crouch**: The player can jump and crouch in the air. That makes nothing special.
-    * **Jump+ Crouch + Distance Attack (horizontal and vertical**): The player can attack enemies doing it.     
-    * **Run + Jump**: The player can run and jump, and if is in a horizontal direction, the character jumps more in the X axis, in a diagonal movement.     
+
+    * **Jump+ Crouch + Distance Attack (horizontal and vertical**): The player can attack enemies doing it. 
+    
+    * **Run + Jump**: The player can run and jump, and if is in a horizontal direction, the character jumps more in the X axis, in a diagonal movement.
+     
     * **Run + Jump + Crouch**: Like the Jump + Crouch dynamic, it does nothing spcecial, but the player can reach little secret places.    
+
     * **Run + Jump + Dash**: A way to move faster around the levels.   
-    * **Run + Jump + Dash + Distance Attack (Horizontal and Vertical)**: A beautiful dynamic to see.   
+
+    * **Run + Jump + Dash + Distance Attack (Horizontal and Vertical)**: A beautiful dynamic to see.
+   
     * **Run + Jump + Dash + Melee Attack**: Another way to attack enemies.  
 
 
