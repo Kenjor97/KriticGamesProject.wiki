@@ -8,11 +8,12 @@
 
      * Basic mechanics
 
-       * **Run**: The character moves at a constant speed. He can go to the left and to the right. This mechanic can be used from the beginning of the game. It has a 1 second cooldown time when you stop doing it, and a 0.5 second time of response (provisional, we need to test it). 
+       * **Run**: The character moves at a constant speed. He can go to the left and to the right. It has a 1 second cooldown time when you stop doing it, and a 0.5 second time of response (provisional, we need to test it). 
 
-       * **Jump**: The character jumps, and can go to higher platforms, or other places, in order to not die or continue on a path. This mechanic can be used from the beginning of the game. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The charachter jumps 1.5 meters (provisional) up  in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction), in a diagonal movement. The diagonal movement is more long if the player was running before jumping.    
+       * **Jump**: The character jumps, and can go to higher platforms, or other places, in order to not die or continue on a path. It has a 0,5 seconds of cooldown and response time (provisional, we need to test it). The charachter jumps 1.5 meters (provisional) up  in the X and Y axis (or only in the Y axis if the player doesn't guide the jump direction), in a diagonal movement. The diagonal movement is more long if the player was running before jumping.    
 
        * **Melee Attack**: The character can attack with his weapon, and hit enemies. A melee attack causes 50 points of damage. The melee attack can be used only in horizontal directions (left and right). It has a cooldown time for recover of 0.25 seconds (provisional, we have to test it).
+
        * **Climb**: The character can climb stairs and ladders if is close, above or below.
 
        * **Drag**: The character can drag things like boxes if it's near them and if he moves. Also, he can activate levers and switches.
