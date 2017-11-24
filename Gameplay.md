@@ -232,7 +232,8 @@ The camera will be mostly a lateral scroll camera, with a camera-window (horizon
 
 ### <strong>Controls
 These are the original Controls. The player can change it.
-  * **WASD/arrow keys to move**: W to look up, A to move to the left, S to look down, D to move to the right. Same with the arrow keys. Also to move in menus (W / up arrow key to go up, S / Down arrow key to go down).  
+  * **A / D/ arrow keys to move**: W to look up, A to move to the left, S to look down, D to move to the right. Same with the arrow keys. Also to move in menus (W / up arrow key to go up, S / Down arrow key to go down).  
+  * ** W to look up
   * **Spacebar key** to jump. When the player has the skill, it can do the double jump pressing two times the Space.
   * **Left Shift key** to dash.
   * **E key** to do the melee attack. If the player mantains pressing the button for a second and it has the skill, it can do the Distance attack.
