@@ -238,9 +238,10 @@ These are the original Controls. The player can change it.
   * **Left Shift key** to dash.
   * **E key** to do the melee attack. If the player mantains pressing the button for a second and it has the skill, it can do the Distance attack.
   * **P key or Escape key** to pause the game.
- * **Mouse and Mouse Left Click button** to move in menu screen. Also the player can attack with the Left Click button, just like with the E key.  
+  * **Mouse and Mouse Left Click button** to move in menu screen. Also the player can attack with the Left Click button, just like with the E key.  
+  *
   * **Enter key** to accept in menus.
-   * **Backspace key** to decline/ go back in menus.
+  * **Backspace key** to decline/ go back in menus.
 
 **For the Xbox 360 controller**:
    * **Directional pad** to move (same as with the keyboard).
