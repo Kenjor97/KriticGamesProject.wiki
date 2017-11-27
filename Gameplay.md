@@ -78,9 +78,9 @@
 Attack | Damage Points 
 ------------ | -------------  
 Basic Melee Attack  | 50 Damage Points   
-Basic Distance Attack |  75 Damage Points
-Dash + Melee Attack |  100 Damage Points
-Dash + Distance Attack |  125 Damage Points
+Basic Distance Attack |  100 Damage Points
+Ataque en picado |  200 Damage Points
+
 
 
 The time recover after a complex dynamic is given by the next mechanic that the player does. 
