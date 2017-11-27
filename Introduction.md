@@ -39,6 +39,7 @@ Cartoon, 3D levels and 2D Characters
  * Some enemies have keys that the player needs to finish the levels. Without these keys, the player can't finish the game.
  * If a hazard touches the player, the player dies. 
  * If the player falls into a hole, dies.
+ * Si el player toca a un enemigo, le baja una vida. 
 
 ### Positive and Negative Feedback  
 
