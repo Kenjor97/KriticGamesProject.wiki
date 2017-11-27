@@ -170,7 +170,8 @@ Life Points: 300 points
 
 
    ### FirstBoss 
-It's a bomber pupprteer. It throws bombs to the player. It will have a key.  
+It's a bomber pupprteer. It throws bombs to the player. It will have a key. The player can hurt the enemy with the melee attack. It is in a high platform. La llave estará en un cofre en la punta izquierda de la habitación. Cuendo pasas un trigger al volver, se cierra la puerta y entra el boss. Tira bombas. En la plataforma principal hay pinchos.  
+
 
 
    ### Second Boss 
