@@ -168,7 +168,12 @@ Stun Time: 0.75 seconds
 Attack Points: 250 points  
 Life Points: 300 points  
 
-   ### First Boss 
+
+   ### FirstBoss 
+It's a bomber pupprteer. It throws bombs to the player. It will have a key.  
+
+
+   ### Second Boss 
 It's a big head that seems a part of a trunk with two big fists. It gets angry when the player hits him. It has 3 states: Normal, Angry, Furious. The two fists are in two platforms. They can move an attack the player. It's stunned when he lost 50 per cent of life.         
 Detection distance: 3 meters per fist  
 Attack Response/Cooldown time: 2 seconds (if angry, 0.25 secs)  
@@ -178,7 +183,7 @@ Attack Points: 125 points
 Life Points: 350 points  
 
 
-   ### Second Boss 
+   ### Third Boss 
 It is an wood-maded archer with a flower in the head, and it wears a leaves dress and the special boots. It is jumping all the time between platforms. It has 3 states: Patrol, Chase, Attack.     
 Detection distance: 5 meters  
 Attack Response/Cooldown time: 0.75 seconds  
