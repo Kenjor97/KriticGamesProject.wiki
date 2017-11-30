@@ -72,6 +72,14 @@
     * **Run + Jump + Dash + Distance Attack (Horizontal and Vertical)**: A beautiful dynamic to see.
    
     * **Run + Jump + Dash + Melee Attack**: Another way to attack enemies.  
+    * **Walk**
+    * **Walk+ Jump**
+    * **Walk + Double Jump**
+    * **Walk + Dash**
+    * **Walk + Double Jump + Dash**
+    * **Walk + Melee Attack**
+    * **Walk + Jump**
+    * **Walk + Jump + Attack**
 
 
 
